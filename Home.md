@@ -14,6 +14,15 @@ This plugin allows multilingual contact form 7 management using the polylang plu
 7. Now open the Contact Form table list and you should see the polylang language columns added to your form table.  You can edit forms and change their language assignment, as well as associate translated forms.
 8. The form table list does not display the language content properly, this is due to a restriction in the CF7 code.  There is a small change that can be done to the code to enable this, and you can follow my instructions in the section **CF7 Code Modification** below if you wish.  It should not stop you from using the plugin, you will just be missing the table language columns content and links.
 
+## Screenshots
+
+1. Contact form table list with Polylang language columns.
+![screenshot 1](https://raw.githubusercontent.com/aurovrata/cf7-polylang/master/assets/screenshot-1.png)
+2. Creating a new translation form, with polylang language metabox options.
+![Screenshot 2](https://raw.githubusercontent.com/aurovrata/cf7-polylang/master/assets/screenshot-2.png)
+3. There is a bug in the integration which fails to pick the fact that language options have been saved.  So even after click the 'Save' button you will see the familiar alert window popup, you can safely ignore the message.
+![Screenshot 3](https://raw.githubusercontent.com/aurovrata/cf7-polylang/master/assets/screenshot-3.png)
+
 ## Frequently Asked Questions
 ### My new forms are not translated in my language
 
