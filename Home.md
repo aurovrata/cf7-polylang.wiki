@@ -44,4 +44,5 @@ this need to be changed to,
   return apply_filters( "manage_cf7_custom_column", $column_name, $item->id() );
 }
 `
+
 if you want the language columns to be filled in.  I have [requested the author](https://wordpress.org/support/topic/request-for-new-filter-for-extending-cf7-admin-dashboard-table) of the plugin to include the modification in his next release, so I hope this will not be required in the future.
